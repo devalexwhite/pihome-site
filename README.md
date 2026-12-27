@@ -10,4 +10,6 @@ The GIFs show six seconds of the Rust dashboard at 800 × 480 and 10 fps using s
 
 ## Deployment
 
-The Cloudflare Worker is named `pihome`. Check the site with `cf deploy public --dry-run` and deploy manually with `cf deploy public` if needed. Review changes to `public/install.sh` carefully because visitors run that file directly on their devices.
+Cloudflare Workers Builds watches `main`. Each push runs `sh -n public/install.sh` and then `npx --yes cf@1.4.0 deploy public` on the `pihome` Worker. Branch previews are disabled.
+
+Check the site with `cf deploy public --dry-run` and deploy manually with `cf deploy public` if needed. Review changes to `public/install.sh` carefully because visitors run that file directly on their devices.
