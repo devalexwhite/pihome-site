@@ -1,0 +1,310 @@
+@font-face {
+  font-family: Jersey;
+  src: url(Jersey10-Regular.ttf);
+}
+@font-face {
+  font-family: Plex;
+  src: url(IBMPlexMono-Medium.ttf);
+}
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: auto;
+  width: min(1088px, 92%);
+  font:
+    16px/1.6 Plex,
+    monospace;
+  color: #000;
+  background: white;
+}
+a {
+  color: inherit;
+  text-underline-offset: 4px;
+}
+header,
+footer,
+nav,
+.brand,
+nav a,
+button,
+.command,
+.controls {
+  display: flex;
+  align-items: center;
+}
+header,
+footer {
+  justify-content: space-between;
+  padding: 16px 0;
+}
+header {
+  border-bottom: 1px solid;
+}
+header a,
+footer a {
+  text-decoration: none;
+}
+.brand {
+  font: 44px/1 Jersey;
+  gap: 12px;
+}
+nav {
+  gap: 36px;
+}
+nav a {
+  gap: 8px;
+  min-height: 48px;
+}
+nav a:hover,
+footer a:hover {
+  text-decoration: underline;
+}
+.hero {
+  text-align: center;
+  padding: 40px 0 32px;
+}
+h1,
+h2,
+h3,
+p,
+figure {
+  margin: 0;
+}
+h1,
+h2,
+h3 {
+  font:
+    normal clamp(56px, 11.6vw, 96px)/0.95 Jersey,
+    sans-serif;
+}
+.hero p {
+  font-size: clamp(15px, 2vw, 20px);
+  margin: 12px 0 28px;
+  color: #555;
+}
+.command {
+  width: fit-content;
+  max-width: 100%;
+  margin: 0 auto 12px;
+  padding: 6px;
+  background: #000;
+  color: white;
+  gap: 24px;
+  text-align: left;
+}
+code {
+  font-family: inherit;
+  overflow-wrap: anywhere;
+}
+.command code {
+  padding-left: 14px;
+  user-select: all;
+}
+.command code:before {
+  content: "$ ";
+  color: #bfbfbf;
+}
+button {
+  font: inherit;
+  text-transform: uppercase;
+  cursor: pointer;
+  color: black;
+  background: white;
+  justify-content: center;
+  gap: 10px;
+  border: none;
+  padding: 0 16px;
+  min-height: 48px;
+  transition:
+    background 0.15s,
+    color 0.15s;
+}
+button:hover {
+  background: #eee;
+}
+button:active,
+button[aria-pressed="true"] {
+  background: black;
+  color: white;
+}
+#copy {
+  min-width: 124px;
+}
+#copy:active {
+  outline: 1px solid white;
+}
+small {
+  font-size: 13px;
+  color: #555;
+}
+main,
+footer {
+  max-width: 804px;
+  margin: auto;
+}
+.controls {
+  justify-content: space-between;
+  margin-bottom: 12px;
+  font-size: 15px;
+}
+.controls svg {
+  width: 22px;
+  height: 22px;
+  fill: currentColor;
+}
+#play {
+  width: 48px;
+  padding: 0;
+}
+#play:before {
+  content: "";
+  height: 18px;
+  width: 6px;
+  border-inline: 5px solid;
+}
+#play.stopped:before {
+  width: 0;
+  height: 0;
+  border: 10px solid transparent;
+  border-right: 0;
+  border-left: 16px solid;
+}
+#screen {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 2px solid;
+  image-rendering: pixelated;
+}
+#features,
+#setup {
+  padding-top: 64px;
+}
+h2 {
+  font-size: 60px;
+  border-bottom: 1px solid;
+  padding-bottom: 16px;
+}
+.grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 36px 48px;
+  margin-top: 32px;
+}
+h3 {
+  font-size: 36px;
+  margin-bottom: 8px;
+}
+article p,
+li {
+  color: #555;
+}
+ol {
+  padding-left: 32px;
+}
+li {
+  padding-left: 8px;
+  margin: 20px 0;
+}
+li::marker,
+li a,
+li code {
+  color: black;
+}
+footer {
+  margin-top: 60px;
+  border-top: 1px solid;
+  padding: 24px 0;
+}
+@media (max-width: 860px) {
+  .controls button {
+    padding: 0 8px;
+    font-size: 13px;
+    gap: 6px;
+  }
+  .command {
+    font-size: 14px;
+    gap: 12px;
+  }
+}
+@media (max-width: 700px) {
+  .brand {
+    font-size: 32px;
+    gap: 6px;
+  }
+  .brand img {
+    width: 26px;
+    height: auto;
+  }
+  nav {
+    gap: 14px;
+    font-size: 13px;
+  }
+  nav a {
+    gap: 3px;
+  }
+  header {
+    padding: 8px 0;
+  }
+  h1 {
+    font-size: 11.5vw;
+  }
+  .hero {
+    padding: 40px 0 32px;
+  }
+  .hero p {
+    max-width: 30ch;
+    margin: 12px auto 24px;
+  }
+  .command {
+    font-size: clamp(10px, 3.3vw, 13px);
+    gap: 8px;
+  }
+  .command code {
+    padding-left: 6px;
+  }
+  #copy {
+    padding: 0 8px;
+    min-width: 68px;
+  }
+  #copy svg {
+    display: none;
+  }
+  .controls {
+    margin-bottom: 8px;
+  }
+  .controls button {
+    font-size: clamp(9px, 2.4vw, 13px);
+    flex-direction: column;
+    flex: 1;
+    padding: 4px 0;
+  }
+  .controls button[data-scene="timeline"] {
+    flex: 1.4;
+  }
+  .grid {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+  h2 {
+    font-size: 44px;
+  }
+  #features,
+  #setup {
+    padding-top: 40px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  button {
+    transition: none;
+  }
+}
+.command code span {
+  white-space: nowrap;
+}
+@media (max-width: 860px) {
+  #screen {
+    image-rendering: auto;
+  }
+}
