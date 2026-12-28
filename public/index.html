@@ -6,7 +6,7 @@
     <title>PiHome — A pixel art dashboard for Raspberry Pi</title>
     <meta
       name="description"
-      content="Turn a Raspberry Pi touchscreen into a living weather landscape with a clock, timeline and focus timer. Install PiHome in one command."
+      content="Turn a Raspberry Pi touchscreen into a living weather landscape with a clock, timeline, focus timer and chess. Install PiHome in one command."
     />
     <link rel="icon" href="house.svg" />
     <link rel="stylesheet" href="style.css" />
@@ -16,7 +16,6 @@
     <header>
       <a class="brand" href="#"><img src="house.svg" width="36" height="32" alt="" />PiHome</a>
       <nav
-        ><a href="#features">Features</a><a href="#setup">Setup</a
         ><a href="https://github.com/devalexwhite/pihome"
           >GitHub
           <svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true">
@@ -80,6 +79,14 @@
               /></svg
             >Timer</button
           >
+          <button data-scene="chess"
+            ><svg viewBox="0 0 24 24">
+              <path
+                fill-rule="evenodd"
+                d="M9 2h2v2h7v2h1v2h1v10h1v2h1v2H5v-2h1v-2h1v-2h2v-2h1v-2h1v-2H8v2H4v-2H3V8h1V6h2V4h3zM9 7h2v2H9z"
+              /></svg
+            >Chess</button
+          >
           <button id="play" aria-label="Pause preview"></button>
         </div>
         <img
@@ -122,6 +129,13 @@
             ></article
           >
           <article
+            ><h3>Chess</h3
+            ><p
+              >Tap the knight to play Pip offline, with every move saved between sessions. Pick Easy, Medium
+              or Hard and your color from your phone.</p
+            ></article
+          >
+          <article
             ><h3>Phone settings</h3
             ><p
               >Tap the gear and scan the QR code to set up Wi-Fi, weather and feeds from your phone.</p
@@ -156,8 +170,9 @@
       </section>
     </main>
     <footer
-      ><a href="#">PiHome ↑</a
-      ><a href="https://github.com/devalexwhite/pihome/releases/latest">Latest release ↗</a></footer
+      ><a class="maker" href="https://x.com/MeetAlexAWhite"
+        ><img src="alex.png" width="56" height="56" alt="Alex White" /><span>@MeetAlexAWhite ↗</span></a
+      ></footer
     >
   </body>
 </html>

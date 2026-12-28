@@ -148,6 +148,10 @@ footer {
   margin-bottom: 12px;
   font-size: 15px;
 }
+.controls button {
+  padding: 0 11px;
+  gap: 7px;
+}
 .controls svg {
   width: 22px;
   height: 22px;
@@ -213,15 +217,28 @@ li code {
   color: black;
 }
 footer {
+  justify-content: center;
   margin-top: 60px;
   border-top: 1px solid;
   padding: 24px 0;
 }
+.maker {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.maker img {
+  display: block;
+  width: 56px;
+  height: 56px;
+  border: 2px solid;
+  image-rendering: pixelated;
+}
 @media (max-width: 860px) {
   .controls button {
-    padding: 0 8px;
+    padding: 0 6px;
     font-size: 13px;
-    gap: 6px;
+    gap: 5px;
   }
   .command {
     font-size: 14px;
